@@ -9,7 +9,7 @@ This setup instruction assume you've already installed docker and docker-compose
 
 #####Build docker image
     $ cd reflex-demo
-    $ make dbuild            <--- This is going to take a while so you might want to go grab some beer.
+    $ make dbuild           # Go grab some beer, this is going to take a while.
 
 #####Start the container
     $ cd docker
