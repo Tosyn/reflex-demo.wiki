@@ -20,5 +20,4 @@ This setup instruction assume you've already installed docker and docker-compose
 
 #####Start playing
     $ docker exec -it docker_reflexDemo_1 bash
-    $ cd reflex-platform
     $ ./start
