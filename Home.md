@@ -15,9 +15,9 @@ This setup instruction assume you've already installed docker and docker-compose
     $ cd docker
     $ docker-compose up
 
-#####Check it out
-[http://reflex-demo.dev:8282](http://reflex-demo.dev:8282)
-
 #####Start playing
     $ docker exec -it docker_reflexDemo_1 bash
+    $ git clone https://github.com/reflex-frp/reflex-platform
     $ ./start
+#####Check it out
+[http://reflex-demo.dev:8282](http://reflex-demo.dev:8282)
